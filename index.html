@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+input{
+    padding: 8px;
+    width: 250px;
+}
+button{
+    padding: 8px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+p{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #333333d0;
+}
+
+
+    </style>
+</head>
+<body>
+    <h1>Document Object Model</h1>
+    <p id="para">Your text will appear here.</p>
+    <input type="text" id="userInput"placeholder="Enter some text">
+    <button onclick="updateText()">updateText</button>
+    <script>
+ function updateText(){
+         const input = document.getElementById("userInput");
+         const para1 = document.getElementById("para");
+         para1.textContent = input.value;  
+    }
+
+
+
+
+    </script>
+</body>
+</html>
